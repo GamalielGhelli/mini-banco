@@ -11,11 +11,11 @@ class Client:
     self.cpf = cpf
 
     #Lista par armazenar os cliente associados a uma conta.
-    self.conta = []
+    self.contas = []
 
 
   #Metedo para adicionar uma conta a lista vazia de contas.
-  def Criar_conta(self, conta):
+  def adicionar_conta(self, conta):
 
     #Insere o objeto como lista em contas
     self.contas.append(conta)

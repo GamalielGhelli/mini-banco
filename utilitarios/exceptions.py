@@ -25,7 +25,7 @@ class SaldoInsuficienteError(Exception):
 class ContaInexistenteError(Exception):
 
   """ Exceção levantada ao tentar operar em uma conta que não existe."""
-  def __int__(self, numero_conta, mensagem="A conta especificada não foi encontrada."):
+  def __init__(self, numero_conta, mensagem="A conta especificada não foi encontrada."):
 
     # Numero da conta que não foi encontrada
     self.numero_conta = numero_conta
